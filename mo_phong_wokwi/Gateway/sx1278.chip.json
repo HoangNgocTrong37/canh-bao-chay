@@ -1,0 +1,72 @@
+{
+  "name": "SX1278 Ra-02",
+  "author": "DATN canh bao chay LoRa",
+  "pins": [
+    "3V3",
+    "GND",
+    "MOSI",
+    "MISO",
+    "SCK",
+    "NSS",
+    "RST",
+    "DIO0",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+  ],
+  "controls": [
+    {
+      "id": "gatewayBat",
+      "label": "Gateway ao: 0 tat, 1 bat",
+      "type": "range",
+      "min": 0,
+      "max": 1,
+      "step": 1
+    },
+    {
+      "id": "muc1",
+      "label": "Phong 1 ao: muc canh bao",
+      "type": "range",
+      "min": 0,
+      "max": 3,
+      "step": 1
+    },
+    {
+      "id": "muc2",
+      "label": "Phong 2 ao: muc canh bao",
+      "type": "range",
+      "min": 0,
+      "max": 3,
+      "step": 1
+    },
+    {
+      "id": "bat1",
+      "label": "Phong 1 ao: 0 tat nguon, 1 bat",
+      "type": "range",
+      "min": 0,
+      "max": 1,
+      "step": 1
+    },
+    {
+      "id": "bat2",
+      "label": "Phong 2 ao: 0 tat nguon, 1 bat",
+      "type": "range",
+      "min": 0,
+      "max": 1,
+      "step": 1
+    },
+    {
+      "id": "matGoi",
+      "label": "Ti le mat goi moi chieu (%)",
+      "type": "range",
+      "min": 0,
+      "max": 60,
+      "step": 5
+    }
+  ]
+}

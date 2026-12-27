@@ -1,0 +1,8 @@
+{
+  "name": "MQ-2 + phan ap",
+  "author": "DATN canh bao chay LoRa",
+  "pins": ["5V", "GND", "AO_CHIA", ""],
+  "controls": [
+    { "id": "khi", "label": "Khi tang so voi nen (%)", "type": "range", "min": 0, "max": 400, "step": 5 }
+  ]
+}
