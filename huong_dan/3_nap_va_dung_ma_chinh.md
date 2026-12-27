@@ -39,6 +39,10 @@ Nếu IDE dừng ở dòng `Connecting...`, giữ nút **BOOT** trên bo cho t�
 
 **Trước khi cấp điện, phải gắn ăng-ten LoRa.** Phát khi không có ăng-ten có thể làm hỏng module.
 
+**Không nạp khi chân D34, D33 hoặc VN đang để hở**, vì chân hở gây báo cháy giả. Xem [bước 10](5_kich_ban_chi_tiet.md#bước-10-khóa-các-chân-đọc-trước-khi-nạp-mã-chính).
+
+**Đã lắp UPS thì tháo dây OUT+ của UPS trước khi cắm USB.** Tắt công tắc chưa đủ, vì pin vẫn cấp điện.
+
 ## 3. Chạy lần đầu
 
 Mở **Serial Monitor**, tốc độ **115200**, chọn kiểu xuống dòng **Newline**.

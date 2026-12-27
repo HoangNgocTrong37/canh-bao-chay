@@ -53,8 +53,11 @@ Hai nút nhấn của Gateway nằm ở **D32** (Tắt còi) và **D33** (Thử 
 | --- | --- | --- | --- |
 | 7 | [`Thu_7_GP2Y1010`](../code_thu/Thu_7_GP2Y1010) | Xem bảng GP2Y1010 bên dưới | Đưa khói lại gần thì số tăng |
 | 8 | [`Thu_8_Tai`](../code_thu/Thu_8_Tai) | D25 → TRIG của MOSFET | Tải chạy 5 giây, tắt 5 giây |
-| 10 | [`NutPhong`](../code_chinh/NutPhong) và [`Gateway`](../code_chinh/Gateway) | Giữ nguyên dây | Gateway hiện dữ liệu của phòng |
-| 11 | Giữ chương trình chính | Lắp UPS, pin; 5V trước UPS → 10 kΩ → VN; VN → 15 kΩ → GND | Rút adapter mà ESP32 không khởi động lại |
+| 10 | Chưa nạp gì | Chân D34, D33, VN nào chưa dùng thì nối theo [bước 10](5_kich_ban_chi_tiet.md#bước-10-khóa-các-chân-đọc-trước-khi-nạp-mã-chính) | Không chân nào trong ba chân này để hở |
+| 11, 12 | [`NutPhong`](../code_chinh/NutPhong) và [`Gateway`](../code_chinh/Gateway) | Giữ nguyên dây | Gateway hiện dữ liệu của phòng |
+| 14 | Giữ chương trình chính | Lắp UPS, pin; 5V trước UPS → 10 kΩ → VN; VN → 15 kΩ → GND | Rút adapter mà ESP32 không khởi động lại |
+
+Từng bước chi tiết kèm cách dò lỗi: [kịch bản chi tiết](5_kich_ban_chi_tiet.md).
 
 Lắp nút phòng thứ hai y hệt, nhớ sửa `MA_NUT = 2` trong `CauHinh.h` trước khi nạp.
 

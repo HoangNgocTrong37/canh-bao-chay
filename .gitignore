@@ -5,3 +5,6 @@ Thumbs.db
 Workspace.*
 *.workspace
 Project Backups/
+
+__pycache__/
+*.pyc

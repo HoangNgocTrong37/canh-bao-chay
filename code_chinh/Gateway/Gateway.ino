@@ -1,6 +1,6 @@
 /*
   Gateway.ino - Bộ trung tâm của hệ thống cảnh báo cháy sớm đa cảm biến LoRa
-  Bo mạch : ESP32 DevKitC V4 (chọn "ESP32 Dev Module")
+  Bo mạch : ESP32 DevKit 30 chân (chọn "ESP32 Dev Module")
   Thư viện: RadioLib, U8g2 (Wi-Fi, web, HTTPS có sẵn trong lõi ESP32)
 
   Lần đầu dùng: mở Serial Monitor 115200, gõ lệnh wifi, token, chat (gõ help để xem).

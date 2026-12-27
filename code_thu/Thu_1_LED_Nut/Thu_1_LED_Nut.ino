@@ -1,11 +1,12 @@
-// BƯỚC 1: thử ESP32, hai LED và nút nhấn (chân giống sơ đồ nút phòng)
+// BƯỚC 1: thử ESP32, hai LED và nút nhấn
 // D14 -> 330 ohm -> LED đỏ   (chân dài) -> chân ngắn xuống GND
 // D13 -> 330 ohm -> LED xanh (chân dài) -> chân ngắn xuống GND
 // D26 -> nút nhấn -> GND  (không cần điện trở)
+// GATEWAY dùng nút ở D32 (Tắt còi) và D33 (Menu): sửa số 26 bên dưới thành 32, thử xong đổi thành 33
 
 const int LED_DO = 14;
 const int LED_XANH = 13;
-const int NUT = 26;
+const int NUT = 26;       // nút phòng: 26. Gateway: 32, rồi 33
 
 bool nhanTruoc = false;
 int soLan = 0;

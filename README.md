@@ -14,7 +14,9 @@ Mô hình cho khu nhà trọ, gồm **2 nút phòng** và **1 bộ trung tâm (G
 | [`code_chinh/`](code_chinh) | Chương trình chính: `NutPhong` và `Gateway` |
 | [`code_thu/`](code_thu) | 9 chương trình nhỏ để thử từng linh kiện |
 | [`so_do/`](so_do) | Sơ đồ đấu nối và bảng nối từng dây |
-| [`huong_dan/`](huong_dan) | Hướng dẫn lắp, thử, nạp mã và chạy mô phỏng |
+| [`huong_dan/`](huong_dan) | Hướng dẫn lắp, thử, nạp mã, đo đạc và chạy mô phỏng |
+| [`cong_cu/`](cong_cu) | Chương trình ghi log và tính số liệu trên máy tính |
+| [`so_lieu/`](so_lieu) | Bảng kết quả đo và tệp log gốc |
 | [`mo_phong_wokwi/`](mo_phong_wokwi) | Mã chạy mô phỏng trên Wokwi, **không nạp vào mạch thật** |
 
 ## Bắt đầu từ đâu
@@ -22,7 +24,16 @@ Mô hình cho khu nhà trọ, gồm **2 nút phòng** và **1 bộ trung tâm (G
 1. [Chuẩn bị linh kiện](huong_dan/1_linh_kien.md)
 2. [Lắp và thử từng linh kiện](huong_dan/2_lap_va_thu_tung_buoc.md)
 3. [Nạp và dùng chương trình chính](huong_dan/3_nap_va_dung_ma_chinh.md)
-4. [Chạy mô phỏng trên Wokwi](huong_dan/4_mo_phong_wokwi.md) (không cần linh kiện)
+4. [Kịch bản chi tiết từng bước, kèm cách dò lỗi](huong_dan/5_kich_ban_chi_tiet.md)
+5. [Hiệu chuẩn và đo đạc](huong_dan/7_hieu_chuan_va_do_dac.md)
+
+Xem thêm: [tra cứu kỹ thuật](huong_dan/6_tra_cuu_ky_thuat.md), [hoàn thiện báo cáo](huong_dan/8_hoan_thien_bao_cao.md), [chạy mô phỏng trên Wokwi](huong_dan/4_mo_phong_wokwi.md) (không cần linh kiện).
+
+## Làm cùng agent
+
+Agent đọc [`AGENTS.md`](AGENTS.md) để biết cách hướng dẫn và [`TIEN_DO.md`](TIEN_DO.md) để biết đang làm tới đâu. Câu mở đầu mẫu:
+
+> Đọc AGENTS.md và TIEN_DO.md, rồi hướng dẫn tôi làm bước tiếp theo. Mỗi lần một bước, chờ tôi gửi kết quả.
 
 ## Sơ đồ đấu nối
 

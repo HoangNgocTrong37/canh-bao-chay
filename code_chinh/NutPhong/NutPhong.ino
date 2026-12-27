@@ -1,6 +1,6 @@
 /*
   NutPhong.ino - Nút phòng của hệ thống cảnh báo cháy sớm đa cảm biến LoRa
-  Bo mạch : ESP32 DevKitC V4 (chọn "ESP32 Dev Module")
+  Bo mạch : ESP32 DevKit 30 chân (chọn "ESP32 Dev Module")
   Thư viện: RadioLib, OneWire, DallasTemperature
 
   NHỚ SỬA MA_NUT trong CauHinh.h: Phòng 1 để 1, Phòng 2 để 2.
